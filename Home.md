@@ -142,20 +142,20 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 
 ### Risk/Impact Matrix ### 
-1.	Cost Risk
+1.	Cost Risk <br/>
 [[images/costrisk.PNG]]
 
  
 
 
-2.	Performance Risk
+2.	Performance Risk <br/>
 [[images/performancerisk.PNG]]
  
 
 
 
 
-3.	Schedule Risk
+3.	Schedule Risk <br/>
 [[images/SCHEDULERISK.PNG]]
 
  
