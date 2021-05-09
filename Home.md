@@ -1,6 +1,6 @@
 Welcome to the SWE20001-D-Task wiki!
 
-Project Vision:
+# Project Vision: # 
 
 # 1.	Executive Summary # 
 
@@ -37,7 +37,7 @@ The client should be able to have a look at the brand and services anytime and a
 
 The project will be delivered as a web based app which requires HTML, CSS and PHP codes. HTML codes are mainly used for the layout and all the contents of the webpage whereas the CSS codes will support the HTML files by design of the website. The PHP codes will be minor in the project as its’ purpose is to write input data and read recorded data. 
 
-The webpage contains :
+### The webpage contains : ### 
 1.	Homepage
 2.	Digital Showroom Page
 3.	4 Sub Vehicle Category Pages
@@ -54,14 +54,14 @@ Another file will be attached upon submission
 
 
 
-# Additional features to be implemented :# 
+### Additional features to be implemented : ### 
 
 1.	Add function of saving enquiry form results to database
 2.	Add function for admin panel to access/display the data previously submitted to enquiry form
 3.	Add drop down menu for digital showroom
 4.	Add new page for each car that shows the specification of the car
 
-Alternatives considered but not included
+### Alternatives considered but not included ### 
 
 An idea was proposed which is adding a ‘login feature’ for admin to edit and view some information on the website. After discussion and consideration, the team decided to not add the function due to reasons :
 
@@ -85,7 +85,7 @@ Instead of this feature, the team decided to make it simpler which is for the   
 
 The project is focusing on the targeted audience, in this case the client and the sale manager of the car dealership. For the client, they should be able to browse through selection of cars and knowing the specifications of the cars to prevent questioning regarding the products. The client should also be able to send an enquiry form for booking details. For the sale manager, he/she should be able to retrieve information from the clients in the website’s database.
 
-User Case Specification 1
+### User Case Specification 1 ### 
 Use Case Name :	Filling enquiry form
 Actor(s)	Client(Primary)
 Summary Description	Allow clients to fill in the enquiry form.
@@ -112,7 +112,7 @@ Non-Functional Requirements	       NF1: Time taken for complete the task.
 
 
 
-User Case Specification 2	
+### User Case Specification 2	### 
 Use Case Name :	Check client’s details
 Actor(s)	Sale Manager(Primary)
 Summary Description	Allow sale manager to access client’s details
@@ -147,7 +147,7 @@ Non-Functional Requirements	       NF1: Time taken for complete the task.
 
 
 
-Use Case Diagram
+### Use Case Diagram ### 
 
  
 
@@ -163,7 +163,7 @@ Use Case Diagram
 
 
 
-# 5.	Release plan:# 
+# 5.	Release plan: # 
 The project schedule showing number of iterations, their durations, and expected release dates. May use a high-level Gantt chart.
 
 
@@ -183,7 +183,7 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 
 
-# 6.	Risks:# 
+# 6.	Risks: # 
 
 1.	Schedule risk
 -	Schedule risk is the risk that project task and activities will take longer than the actual time given to complete causing the project to be delayed therefore resulting to poor planning. Schedule risk often involved in cost related due each time that is wasted or delayed, cost will be increasing every time to keep the project on going and it slows down the project benefits.
@@ -201,7 +201,7 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 
 
-Risk/Impact Matrix 
+### Risk/Impact Matrix ### 
 1.	Cost Risk
 
 
@@ -220,7 +220,7 @@ Risk/Impact Matrix
 
  
 
-Management to the risk.
+### Management to the risk. ### 
 1.	Risk Avoidance
 
 Risk avoidance is when our team refuses to accept it, or does not permit risk existence. Therefore, we would engage in decisions which could give rise to any risk. For example, we could divide our tasks accordingly to manage scheduled risk better, and also plan the tasks carefully as to not result in any project delays. We could also go through design evaluation processes where we ask external parties, such as higher members of Chevrolet company to use test project and send us their feedback. This could tackle performance issues which may rise from dissatisfaction of our clients.
