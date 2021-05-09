@@ -82,16 +82,19 @@ Instead of this feature, the team decided to make it simpler which is for the   
 The project is focusing on the targeted audience, in this case the client and the sale manager of the car dealership. For the client, they should be able to browse through selection of cars and knowing the specifications of the cars to prevent questioning regarding the products. The client should also be able to send an enquiry form for booking details. For the sale manager, he/she should be able to retrieve information from the clients in the website’s database.
 
 ### User Case Specification 1 ### 
+
 [[images/usercasespecification1.png]]
 
 
 ### User Case Specification 2	### 
+
 [[images/usercasespecification2.png]]
 
 
 
 
 ### Use Case Diagram ### 
+
 [[images/usecasediagram.png]]
 
  
