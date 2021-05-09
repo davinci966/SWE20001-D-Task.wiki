@@ -88,14 +88,14 @@ The project is focusing on the targeted audience, in this case the client and th
 
 ### User Case Specification 2	### 
 
-[[images/usercasespecification2.PNG.png]]
+[[images/usercasespecification2.PNG]]
 
 
 
 
 ### Use Case Diagram ### 
 
-[[images/usecasediagram.PNG.png]]
+[[images/usecasediagram.PNG]]
 
  
 
@@ -117,7 +117,7 @@ The project schedule showing number of iterations, their durations, and expected
 
 Project will be expected to deliver before the end of this month. Our team decided to do the tasks by 2 sprints. Our sprint only consists of 1 week since we are going to manage the project fast paced. A gantt chart will present how we will divide our tasks and the end date is usually expected while the reality it’s going to be earlier than that.
 
-[[images/ganttchart.PNG.png]]
+[[images/ganttchart.PNG]]
 
 
 
@@ -143,20 +143,20 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 ### Risk/Impact Matrix ### 
 1.	Cost Risk
-[[images/costrisk.PNG.png]]
+[[images/costrisk.PNG]]
 
  
 
 
 2.	Performance Risk
-[[images/performancerisk.PNG.png]]
+[[images/performancerisk.PNG]]
  
 
 
 
 
 3.	Schedule Risk
-[[images/SCHEDULERISK.PNG.png]]
+[[images/SCHEDULERISK.PNG]]
 
  
 
