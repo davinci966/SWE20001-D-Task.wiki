@@ -83,7 +83,7 @@ The project is focusing on the targeted audience, in this case the client and th
 
 ### User Case Specification 1 ### 
 
-[[images/usercasespecification1.PNG.png]]
+[[images/usercasespecification1.PNG]]
 
 
 ### User Case Specification 2	### 
