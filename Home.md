@@ -2,7 +2,7 @@ Welcome to the SWE20001-D-Task wiki!
 
 Project Vision:
 
-# 1.	Executive Summary# 
+# 1.	Executive Summary # 
 
 The purpose of the report is to help the organization analysis and clarify about the impact of the business processes, competing technologies and information systems in the organization. By understanding how the business processes will affect the business operates, the raw data given by the organization will be analyzed so that the organization can make improvements in the growth of future sales. Moreover, current and future business models are created to show how a different business structure can help in enhancing the business operation and increase the profits of the organization. 
 
