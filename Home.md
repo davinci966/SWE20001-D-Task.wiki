@@ -142,20 +142,20 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 
 ### Risk/Impact Matrix ### 
-1.	Cost Risk <br/>
+### 1.	Cost Risk <br/> ### 
 [[images/costrisk.PNG]]
 
  
 
 
-2.	Performance Risk <br/>
+### 2.	Performance Risk <br/> ### 
 [[images/performancerisk.PNG]]
  
 
 
 
 
-3.	Schedule Risk <br/>
+### 3.	Schedule Risk <br/> ### 
 [[images/SCHEDULERISK.PNG]]
 
  
@@ -176,7 +176,7 @@ Risk transference is handing off risks to a willing third party. This is the mos
 4.	Risk Mitigation
 Risk mitigation is the process of planning for disasters and having a way to lessen negative impacts. We applied examples of risk mitigation by scheduling risky tasks earlier. As the timing of tasks is a major risk factor. Planning difficult tasks until later could increase schedule risks. This would inevitably result in project failure as the project costs increase. We had also reduced activity dependencies. Having multiple dependencies when completing a task could increase schedule risk. To avoid this our team arranged our schedule so as to not have an overabundance of dependencies for a task.
 
-# 7.	Assumptions:# 
+# 7.	Assumptions: # 
 a.	Scope
 This project is made to help the Chevrolet car industry to showcase their products through an online website, where customers are able to review different types of cars and at the same time, communicate with Chevrolet through appointments. This project could help Chevrolet’s car industry to thrive as more customers have easy access to information about their products.  
 
