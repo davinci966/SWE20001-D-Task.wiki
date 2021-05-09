@@ -50,10 +50,6 @@ A mind map have been created for the purpose of website flow.
 [[images/FlowDiagram.png]]
 
 
-
-
-
-
 ### Additional features to be implemented : ### 
 
 1.	Add function of saving enquiry form results to database
@@ -86,68 +82,17 @@ Instead of this feature, the team decided to make it simpler which is for the   
 The project is focusing on the targeted audience, in this case the client and the sale manager of the car dealership. For the client, they should be able to browse through selection of cars and knowing the specifications of the cars to prevent questioning regarding the products. The client should also be able to send an enquiry form for booking details. For the sale manager, he/she should be able to retrieve information from the clients in the website’s database.
 
 ### User Case Specification 1 ### 
-Use Case Name :	Filling enquiry form
-Actor(s)	Client(Primary)
-Summary Description	Allow clients to fill in the enquiry form.
-Priority	Must have
-Status	Medium level of details
-Pre-Condition	-	Client browse for specific car
--	The website is online property
-Post-Condition	-	Client filled the form along with interested product
--	Client details being recorded into the database
-Main Success Scenario	1.	Client browse for car through various selection
-2.	Client search for needed specification
-3.	Client filled in information in enquiry form
-4.	Client’s information has been recorded
-Extensions	       1a. No desired car
-       2a. No desired specification
-       3a. Some information is not filled
-       4a. Internet connection lost upon submitting form
-Business Rules	       B1. Correct details and information
-       B2. Appropriate format of email and phone number
-       B3. Select desired product
-Non-Functional Requirements	       NF1: Time taken for complete the task. 
-       NF2: Language support. 
-       NF3: User-friendly UI. 
-
+[[images/usercasespecification1.png]]
 
 
 ### User Case Specification 2	### 
-Use Case Name :	Check client’s details
-Actor(s)	Sale Manager(Primary)
-Summary Description	Allow sale manager to access client’s details
-Priority	Must have
-Status	Medium level of details
-Pre-Condition	-	Sale manager access to admin panel
--	The website is online property
-Post-Condition	-	Sale manager able to receive clients’ information
-Main Success Scenario	1.	Sale manager access the website
-2.	Sale manager search for clients’ intel
-3.	Sale manager received the clients’ recorded information
-Extensions	       1a. No internet access
-       2a. Client have not filled in the form
-       3a. Error in the database server
-Business Rules	       B1. Admin Panel site acknowledgement
-Non-Functional Requirements	       NF1: Time taken for complete the task. 
-       NF2: Language support. 
-       NF3: User-friendly UI. 
-
-
-
-
-
-
-
-
-
-
-
-
+[[images/usercasespecification2.png]]
 
 
 
 
 ### Use Case Diagram ### 
+[[images/usecasediagram.png]]
 
  
 
@@ -169,15 +114,7 @@ The project schedule showing number of iterations, their durations, and expected
 
 Project will be expected to deliver before the end of this month. Our team decided to do the tasks by 2 sprints. Our sprint only consists of 1 week since we are going to manage the project fast paced. A gantt chart will present how we will divide our tasks and the end date is usually expected while the reality it’s going to be earlier than that.
 
- 
-(A separated file will be included upon submission for clearer vision)
-
-
-
-
-
-
-
+[[images/ganttchart.png]]
 
 
 
@@ -203,20 +140,20 @@ Project will be expected to deliver before the end of this month. Our team decid
 
 ### Risk/Impact Matrix ### 
 1.	Cost Risk
-
+[[images/costrisk.png]]
 
  
 
 
 2.	Performance Risk
-
+[[images/performancerisk.png]]
  
 
 
 
 
 3.	Schedule Risk
-
+[[images/SCHEDULERISK.png]]
 
  
 
