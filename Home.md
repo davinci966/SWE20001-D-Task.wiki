@@ -189,7 +189,7 @@ This project is expected to be finished in two months time. The tasks will be di
 
 c.	Technology
 
-		We are expected to complete this project by using HTML, CSS and PhP.  Our project will be able to run using XAMPP software.
+We are expected to complete this project by using HTML, CSS and PhP.  Our project will be able to run using XAMPP software.
 
 # 8.	Software development process:# 
 
