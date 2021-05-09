@@ -47,7 +47,7 @@ The project will be delivered as a web based app which requires HTML, CSS and PH
 
 A mind map have been created for the purpose of website flow.
  
-Another file will be attached upon submission
+[[images/FlowDiagram.png]]
 
 
 
